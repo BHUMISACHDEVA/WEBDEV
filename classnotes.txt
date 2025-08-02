@@ -1,0 +1,44 @@
+HTML
+CSS
+JS/Tailwind
+
+
+client<-->server commuunicatoin
+
+*client
+
+client is browser or any other user interface like(mobile apps)(Dekstop app) which requests
+
+
+*server
+
+server anyone that provide services is server and is powerful and we do extensive operation mostly error
+ scenarios here i.e why.
+
+
+three level architecture
+
+client<------------------->server<---------------------->server
+browser               web application server            database
+mobile app                node.js
+Dekstop app           
+
+
+here web application server can be a client and server to
+
+*deep dive in server
+-listening mode
+-process and store database
+-connectivity
+-running process
+
+
+*SQl
+-70 percent we use it
+-if we have structure of data we use it
+-ex.My sql
+*NO-SQL
+-we use when we dont know about structure of the data and due to rapid growth there is need for this
+-ex.Mongo DB
+
+                            
